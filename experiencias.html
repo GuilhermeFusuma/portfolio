@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Experiências — Guilherme Fusuma</title>
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="static/css/styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="nav">
+        <a class="brand" href="index.html"><b>g.</b>guilherme fusuma</a>
+        <nav aria-label="Navegação principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li>
+              <a href="expertise.html">Especialidades</a>
+            </li>
+            <li><a href="experiencias.html" aria-current="page">Experiências</a></li>
+            <li><a href="about.html">Sobre</a></li>
+          </ul>
+        </nav>
+        <a class="cta-link" href="mailto:guilherme.kfusuma@gmail.com"
+          >Vamos conversar ↗</a
+        >
+      </header>
+    </div>
+    
+    <main class="wrap">
+      <section>
+        <p class="eyebrow">Experiências</p>
+        <div class="cols exp-intro">
+          <h1>Projetos e conquistas,<br /><em>da prática à nuvem.</em></h1>
+          <p class="mut">
+            Competições, certificações e projetos que construí enquanto
+            aprendia, do SQL ao deploy na AWS.
+          </p>
+        </div>
+      </section>
+
+      <section id="conquistas">
+        <p class="eyebrow">Conquistas</p>
+        <h2 class="exp-title">Reconhecimento e certificações.</h2>
+        <div class="exp-grid">
+          <article class="exp-card exp-card--featured">
+            <div class="exp-card__main"><div class="exp-card__top"><span class="exp-badge">Competição · Medalha de bronze</span><span class="exp-date">2026</span></div>
+              <h3>São Paulo Skills 2026 — Computação em Nuvem (#53)</h3>
+              <p>Dias de dedicação, concentração e aprendizado, colocando à prova conhecimentos e habilidades técnicas sob pressão. A jornada terminou com a medalha de bronze na modalidade de Computação em Nuvem, resultado de toda a preparação e do esforço envolvidos.</p>
+              <a class="exp-link" href="https://lnkd.in/p/dk8Xd-em">Ver publicação no LinkedIn ↗</a>
+            </div>
+            <dl class="exp-details"><dt>Resultado</dt><dd>Medalha de bronze</dd><dt>Edição</dt><dd>São Paulo Skills 2026</dd><dt>Modalidade</dt><dd>#53 Computação em Nuvem</dd><dt>Representando</dt><dd>SENAI Morvan Figueiredo</dd><dt>Preparação</dt><dd>SENAI Mooca</dd><dt>Orientação</dt><dd>Johnny Braga</dd><dt>Foco</dt><dd>Arquitetura e gerenciamento de serviços em nuvem (AWS)</dd></dl>
+          </article>
+          <article class="exp-card"><div class="exp-card__top"><span class="exp-badge">Certificação</span><span class="exp-date">AWS</span></div>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p>Certificação de nível fundamental da Amazon Web Services sobre conceitos e serviços de nuvem.</p>
+            <dl class="exp-details"><dt>Emissor</dt><dd>Amazon Web Services</dd><dt>Nível</dt><dd>Fundamental</dd><dt>Cobre</dt><dd>Conceitos de nuvem, segurança, serviços, preços e suporte</dd></dl>
+            
+          </article>
+          <article class="exp-card"><div class="exp-card__top"><span class="exp-badge">Formação</span><span class="exp-date">2024–2025</span></div>
+            <h3>Melhor aluno da turma</h3>
+            <p>Reconhecimento ao concluir o curso técnico em Desenvolvimento de Sistemas.</p>
+            <dl class="exp-details"><dt>Instituição</dt><dd>SENAI Morvan Figueiredo</dd><dt>Curso</dt><dd>Técnico em Desenvolvimento de Sistemas</dd><dt>Áreas</dt><dd>Desenvolvimento de software, web e bancos de dados</dd></dl>
+            
+          </article>
+        </div>
+      </section>
+
+      <hr />
+      <section id="aws">
+        <p class="eyebrow">Projeto na AWS</p>
+        <h2 class="exp-title">Este portfólio também roda na nuvem.</h2>
+        <ol class="exp-flow" aria-label="Fluxo de deploy">
+          <li class="exp-flow__step"><b>GitHub</b><small>Push na branch main</small></li>
+          <li class="exp-flow__arrow" aria-hidden="true">→</li>
+          <li class="exp-flow__step"><b>GitHub Actions</b><small>Assume uma role IAM via OIDC</small></li>
+          <li class="exp-flow__arrow" aria-hidden="true">→</li>
+          <li class="exp-flow__step"><b>Amazon S3</b><small>Sincroniza os arquivos do site</small></li>
+          <li class="exp-flow__arrow" aria-hidden="true">→</li>
+          <li class="exp-flow__step"><b>CloudFront</b><small>Entrega o site e invalida o cache</small></li>
+        </ol>
+        <div class="exp-grid">
+          <article class="exp-card exp-card--featured">
+            <div class="exp-card__main"><div class="exp-card__top"><span class="exp-badge">Infraestrutura</span><span class="exp-date">dez/2026</span></div>
+              <h3>Deploy automático do portfólio</h3>
+              <p>O site é estático e é publicado a cada push na branch main. A pipeline assume uma role temporária via OIDC, em vez de usar chaves de acesso guardadas no repositório, sincroniza os arquivos com o bucket e invalida o cache da distribuição.</p>
+              <a class="exp-link" href="https://github.com/GuilhermeFusuma/portfolio">Ver o repositório ↗</a>
+            </div>
+            <dl class="exp-details"><dt>Serviços AWS</dt><dd>S3, CloudFront e IAM</dd><dt>Automação</dt><dd>GitHub Actions</dd><dt>Autenticação</dt><dd>OIDC, sem chaves de acesso</dd></dl>
+          </article>
+        </div>
+      </section>
+
+      <hr />
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="f1">
+          <div>
+            <a class="brand" href="index.html"><b>g.</b>guilherme fusuma</a>
+            <h2>Vamos tirar suas ideias do papel.</h2>
+            <p>
+              Tem uma ideia em mente? Estou aberto a projetos interessantes e
+              boas conversas.
+            </p>
+          </div>
+          <nav aria-label="Navegue">
+            <span class="eyebrow">Navegue</span><a href="index.html">Início</a
+            ><a href="expertise.html">Especialidades</a
+            ><a href="experiencias.html" aria-current="page">Experiências</a><a href="about.html">Sobre</a>
+          </nav>
+          <nav aria-label="Contato">
+            <span class="eyebrow">Contato</span
+            ><a class="mail" href="mailto:guilherme.kfusuma@gmail.com"
+              >guilherme.kfusuma@gmail.com</a
+            ><a href="https://github.com/GuilhermeFusuma">GitHub ↗</a
+            ><a
+              href="https://www.linkedin.com/in/guilherme-kenji-fusuma-699a61277/"
+              >LinkedIn ↗</a
+            >
+          </nav>
+        </div>
+        <div class="f2">
+          <span>© 2026 Guilherme Fusuma</span
+          ><span>Feito com cuidado e curiosidade.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

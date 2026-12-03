@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Guilherme Fusuma — Desenvolvedor independente e criativo</title>
+    <title>Guilherme Fusuma — Desenvolvedor de software · Cloud &amp; AWS</title>
     <meta
       name="description"
-      content="Design com propósito. Código bem pensado."
+      content="Técnico em Desenvolvimento de Sistemas e estudante de ADS na FATEC. Python, JavaScript e AWS."
     />
     <meta name="color-scheme" content="light dark" />
     <link rel="stylesheet" href="static/css/styles.css" />
@@ -18,8 +18,10 @@
         <nav aria-label="Navegação principal">
           <ul>
             <li><a href="index.html" aria-current="page">Início</a></li>
-            <li><a href="expertise.html">Especialidades</a></li>
-            <!-- <li><a href="projects.html">Projetos</a></li> -->
+            <li>
+              <a href="expertise.html">Especialidades</a>
+            </li>
+            <li><a href="experiencias.html">Experiências</a></li>
             <li><a href="about.html">Sobre</a></li>
           </ul>
         </nav>
@@ -31,71 +33,58 @@
     <main class="wrap">
       <section class="hero">
         <div>
-          <p class="eyebrow">Desenvolvedor independente e criativo</p>
-          <h1 style="margin-top: 48px">
-            Design com propósito.<br /><span>Código bem pensado.</span>
-          </h1>
+          <p class="eyebrow">Desenvolvedor de software · Cloud &amp; AWS</p>
+          <h1>Desenvolvimento com propósito.<br /><span>Nuvem na prática.</span></h1>
           <p class="lead">
-            Olá, sou Guilherme. Transformo ideias complexas em experiências
-            digitais simples e envolventes, unindo curiosidade e dedicação.
+            Oi, eu sou o Guilherme. Sou técnico em Desenvolvimento de Sistemas,
+            estudo ADS na FATEC e uso Python, JavaScript e AWS para transformar
+            conhecimento em prática.
           </p>
           <div class="btns">
-            <!-- <a class="btn" href="projects.html">Conheça meus projetos ↗</a -->
-            ><a href="about.html" style="font-size: 14px; font-weight: 500"
-              >Um pouco sobre mim →</a
-            >
+            <a class="btn" href="experiencias.html">Ver experiências ↗</a>
+            <a class="btn-link" href="about.html">Um pouco sobre mim →</a>
           </div>
           <p class="status">Aberto a projetos interessantes e boas conversas</p>
         </div>
-        <div class="photo">
-          <img src="imgs/foto_gui.jpeg" alt="Retrato de Guilherme Fusuma" />
+        <img
+          class="photo"
+          src="static/imgs/foto_gui.jpeg"
+          alt="Retrato de Guilherme Fusuma"
+          fetchpriority="high"
+        />
+      </section>
+
+      <hr />
+      <section>
+        <p class="eyebrow">Em destaque</p>
+        <div class="head">
+          <h2>Conquistas e projetos</h2>
+          <a class="cta-link" href="experiencias.html">Todas as experiências ↗</a>
+        </div>
+        <div class="exp-grid">
+          <article class="exp-card">
+            <div class="exp-card__top"><span class="exp-badge">Competição</span><span class="exp-date">2026</span></div>
+            <h3>Medalha de bronze na São Paulo Skills</h3>
+            <p>Computação em Nuvem (#53): dias de dedicação e desafios sob pressão que terminaram em medalha.</p>
+            <dl class="exp-details"><dt>Resultado</dt><dd>Medalha de bronze</dd><dt>Modalidade</dt><dd>#53 Computação em Nuvem</dd></dl>
+            <a class="exp-link" href="experiencias.html#conquistas">Ver detalhes ↗</a>
+          </article>
+          <article class="exp-card">
+            <div class="exp-card__top"><span class="exp-badge">Certificação</span><span class="exp-date">AWS</span></div>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p>Certificação de nível fundamental sobre conceitos e serviços de nuvem da Amazon Web Services.</p>
+            <dl class="exp-details"><dt>Emissor</dt><dd>Amazon Web Services</dd><dt>Nível</dt><dd>Fundamental</dd></dl>
+            <a class="exp-link" href="experiencias.html#conquistas">Ver detalhes ↗</a>
+          </article>
+          <article class="exp-card">
+            <div class="exp-card__top"><span class="exp-badge">Infraestrutura</span><span class="exp-date">dez/2026</span></div>
+            <h3>Este portfólio roda na AWS</h3>
+            <p>Site estático publicado automaticamente a cada push, com S3, CloudFront e autenticação por OIDC.</p>
+            <dl class="exp-details"><dt>Serviços AWS</dt><dd>S3, CloudFront e IAM</dd><dt>Automação</dt><dd>GitHub Actions</dd></dl>
+            <a class="exp-link" href="experiencias.html#aws">Ver detalhes ↗</a>
+          </article>
         </div>
       </section>
-      <hr />
-      <!-- <section>
-        <p class="eyebrow">Algumas coisas que desenvolvi</p>
-        <div class="head">
-          <h2>Trabalhos em destaque</h2>
-          <a class="mut" href="projects.html" style="font-size: 14px"
-            >Ver todos os projetos ↗</a
-          >
-        </div>
-        <div class="grid2">
-          <a class="proj" href="projects.html"
-            ><div class="pv">
-              <div class="mock">
-                <b style="color: var(--ink); font-size: 14px">orbit</b
-                ><strong>Mais espaço para se concentrar.</strong>
-                <div class="row">
-                  <i><b>12</b>Tarefas ativas</i><i><b>04</b>Projetos</i
-                  ><i><b>86%</b>No caminho certo</i>
-                </div>
-              </div>
-            </div>
-            <h3>
-              Orbit — uma forma mais tranquila de trabalhar
-              <span aria-hidden="true">↗</span>
-            </h3>
-            <p class="tags">Design de produto / React / TypeScript</p></a
-          >
-          <a class="proj" href="projects.html"
-            ><div class="pv">
-              <div class="mock">
-                <b style="color: var(--ink); font-size: 16px">forma</b>
-                <div class="serif">
-                  Objetos para o dia a dia.<br />Uma vida extraordinária.
-                </div>
-                <span class="pill">Conheça a coleção</span>
-              </div>
-            </div>
-            <h3>
-              Forma — comércio pensado em cada detalhe
-              <span aria-hidden="true">↗</span>
-            </h3>
-            <p class="tags">Comércio eletrônico / Next.js / Tailwind CSS</p></a
-          >
-        </div>
-      </section> -->
     </main>
     <footer>
       <div class="wrap">
@@ -109,10 +98,9 @@
             </p>
           </div>
           <nav aria-label="Navegue">
-            <span class="eyebrow">Navegue</span
-            ><a href="index.html" aria-current="page">Início</a
+            <span class="eyebrow">Navegue</span><a href="index.html" aria-current="page">Início</a
             ><a href="expertise.html">Especialidades</a
-            <!-- ><a href="projects.html">Projetos</a><a href="about.html">Sobre</a> -->
+            ><a href="experiencias.html">Experiências</a><a href="about.html">Sobre</a>
           </nav>
           <nav aria-label="Contato">
             <span class="eyebrow">Contato</span

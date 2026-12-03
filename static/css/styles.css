@@ -184,18 +184,11 @@ main section {
   aspect-ratio: 4/5;
   background: var(--surf);
   border-radius: 4px;
-  overflow: hidden;
   display: grid;
   place-content: center;
   text-align: center;
   color: var(--mut);
   font-size: 14px;
-}
-.photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
 }
 .head {
   display: flex;
@@ -494,4 +487,316 @@ footer {
     flex-wrap: wrap;
     gap: 12px;
   }
+}
+
+/* ===== Experiências ===== */
+:root {
+  --exp-shadow: 0 1px 2px rgba(15, 28, 51, 0.05);
+  --exp-shadow-hover: 0 18px 40px -18px rgba(15, 28, 51, 0.28);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --exp-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --exp-shadow-hover: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+  }
+}
+.exp-intro {
+  margin-top: 32px;
+}
+.exp-intro p {
+  max-width: 48ch;
+}
+.exp-title {
+  margin-top: 12px;
+}
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+/* cartão */
+.exp-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  box-shadow: var(--exp-shadow);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+.exp-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--acc);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+.exp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--exp-shadow-hover);
+  border-color: color-mix(in srgb, var(--acc) 45%, var(--rule));
+}
+.exp-card:hover::before {
+  transform: scaleX(1);
+}
+.exp-card:has(.exp-link:focus-visible) {
+  outline: 2px solid var(--acc);
+  outline-offset: 3px;
+}
+.exp-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.exp-badge {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--acc);
+  background: color-mix(in srgb, var(--acc) 12%, transparent);
+}
+.exp-date {
+  font-size: 12px;
+  color: var(--mut);
+  white-space: nowrap;
+}
+.exp-card h3 {
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.exp-card p {
+  font-size: 15px;
+  color: var(--mut);
+}
+
+/* detalhes */
+.exp-details {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 16px;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+}
+.exp-details dt {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mut);
+  padding-top: 2px;
+}
+.exp-details dd {
+  margin: 0;
+}
+
+/* link: o cartão inteiro vira clicável */
+.exp-link {
+  margin-top: auto;
+  padding-top: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--acc);
+}
+.exp-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.exp-card:hover .exp-link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.exp-card:not(:has(.exp-link)) {
+  cursor: default;
+}
+
+/* cartão em destaque (largura total) */
+.exp-card--featured {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  padding: 40px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--acc) 10%, var(--card)),
+    var(--card) 65%
+  );
+}
+.exp-card--featured::after {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--acc) 22%, transparent),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+.exp-card--featured:hover {
+  transform: none;
+}
+.exp-card--featured h3 {
+  font-size: clamp(24px, 2.6vw, 32px);
+}
+.exp-card--featured .exp-details {
+  align-self: start;
+  padding: 20px 24px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--card);
+  position: relative;
+  z-index: 1;
+}
+.exp-card__main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+/* fluxo de deploy */
+.exp-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 32px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.exp-flow__step {
+  flex: 1;
+  min-width: 160px;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  counter-increment: step;
+  box-shadow: var(--exp-shadow);
+}
+.exp-flow__step::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--acc);
+  background: color-mix(in srgb, var(--acc) 14%, transparent);
+}
+.exp-flow__step b {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.exp-flow__step small {
+  font-size: 13px;
+  color: var(--mut);
+}
+.exp-flow__arrow {
+  align-self: center;
+  font-size: 20px;
+  color: var(--acc);
+}
+
+@media (max-width: 1100px) {
+  .exp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 960px) {
+  .exp-card--featured {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px;
+  }
+  .exp-flow__arrow {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .exp-card,
+  .exp-card::before {
+    transition: none;
+  }
+  .exp-card:hover {
+    transform: none;
+  }
+}
+
+/* ===== Início ===== */
+.hero h1 {
+  margin-top: 48px;
+}
+.btn-link {
+  font-size: 14px;
+  font-weight: 500;
+}
+.btn-link:hover {
+  color: var(--acc);
+}
+.head .cta-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+img.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* ===== Sobre ===== */
+.about-intro {
+  margin-top: 32px;
+  grid-template-columns: 1.5fr 1fr;
+}
+.about-intro p {
+  max-width: 44ch;
+}
+.about-title {
+  margin-top: 12px;
+}
+.about img.photo {
+  align-self: start;
+}
+.steps {
+  list-style: none;
+  padding: 0;
 }
